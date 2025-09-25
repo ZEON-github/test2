@@ -1,0 +1,25 @@
+{
+  "sources": [
+    {
+      "id": "311cc8d4-54e1-4024-b8f6-8585c59dc411",
+      "name": "new-source",
+      "type": "RealTimeWeather",
+      "properties": {
+        "latitude": 31.280275298927592,
+        "longitude": 120.701606579045
+      }
+    }
+  ],
+  "destinations": [],
+  "streams": [
+    {
+      "id": "14d10843-e647-46cd-9343-2c9b7d8f310d",
+      "name": "Real_time_weather-stream",
+      "type": "DefaultStream",
+      "properties": {},
+      "inputNodes": []
+    }
+  ],
+  "operators": [],
+  "compatibilityLevel": "1.0"
+}
